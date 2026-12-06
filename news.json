@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T04:26:48.600838+05:30",
+  "last_updated": "2026-12-06T09:17:20.512568+05:30",
   "top_pick_ids": [
     1,
     2,
@@ -8,30 +8,30 @@
   "articles": [
     {
       "id": 1,
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison's Weblog",
-      "category": "Writing",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely ",
-      "published_at": "2026-12-06T04:26:48.599819+05:30"
-    },
-    {
-      "id": 2,
       "title": "November sponsors-only newsletter",
       "url": "https://simonwillison.net/2026/Dec/4/november/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for c",
-      "published_at": "2026-12-06T04:26:48.599835+05:30"
+      "published_at": "2026-12-06T09:17:20.511473+05:30"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 179.3k stars · MDX — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "published_at": "2026-12-06T04:26:48.599860+05:30"
+      "published_at": "2026-12-06T09:17:20.511505+05:30"
+    },
+    {
+      "id": 3,
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison's Weblog",
+      "category": "Coding",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like t",
+      "published_at": "2026-12-06T09:17:20.511519+05:30"
     },
     {
       "id": 4,
@@ -40,7 +40,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 150.1k stars · Python — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "published_at": "2026-12-06T04:26:48.599870+05:30"
+      "published_at": "2026-12-06T09:17:20.511528+05:30"
     },
     {
       "id": 5,
@@ -49,34 +49,34 @@
       "source": "Google DeepMind News",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.599881+05:30"
+      "published_at": "2026-12-06T09:17:20.511539+05:30"
     },
     {
       "id": 6,
-      "title": "DeepMind’s New AI Just Changed The AI Race",
-      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable",
-      "published_at": "2026-12-06T04:26:48.599910+05:30"
-    },
-    {
-      "id": 7,
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishi",
-      "published_at": "2026-12-06T04:26:48.599922+05:30"
+      "published_at": "2026-12-06T09:17:20.511552+05:30"
     },
     {
-      "id": 8,
+      "id": 7,
       "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point L",
-      "published_at": "2026-12-06T04:26:48.599952+05:30"
+      "published_at": "2026-12-06T09:17:20.511579+05:30"
+    },
+    {
+      "id": 8,
+      "title": "DeepMind’s New AI Just Changed The AI Race",
+      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable",
+      "published_at": "2026-12-06T09:17:20.511612+05:30"
     },
     {
       "id": 9,
@@ -85,7 +85,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "published_at": "2026-12-06T04:26:48.599960+05:30"
+      "published_at": "2026-12-06T09:17:20.511620+05:30"
     },
     {
       "id": 10,
@@ -94,7 +94,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-      "published_at": "2026-12-06T04:26:48.599969+05:30"
+      "published_at": "2026-12-06T09:17:20.511630+05:30"
     },
     {
       "id": 11,
@@ -103,7 +103,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "November 27, 2026 — How frontier labs buy training data.",
-      "published_at": "2026-12-06T04:26:48.599976+05:30"
+      "published_at": "2026-12-06T09:17:20.511636+05:30"
     },
     {
       "id": 12,
@@ -112,7 +112,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
-      "published_at": "2026-12-06T04:26:48.599984+05:30"
+      "published_at": "2026-12-06T09:17:20.511645+05:30"
     },
     {
       "id": 13,
@@ -121,7 +121,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "published_at": "2026-12-06T04:26:48.600001+05:30"
+      "published_at": "2026-12-06T09:17:20.511662+05:30"
     },
     {
       "id": 14,
@@ -130,7 +130,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 188.3k stars · Python — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "published_at": "2026-12-06T04:26:48.600007+05:30"
+      "published_at": "2026-12-06T09:17:20.511668+05:30"
     },
     {
       "id": 15,
@@ -139,7 +139,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 162.5k stars · Python — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "published_at": "2026-12-06T04:26:48.600022+05:30"
+      "published_at": "2026-12-06T09:17:20.511683+05:30"
     },
     {
       "id": 16,
@@ -148,133 +148,133 @@
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Image",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "published_at": "2026-12-06T04:26:48.600032+05:30"
+      "published_at": "2026-12-06T09:17:20.511693+05:30"
     },
     {
       "id": 17,
-      "title": "All-Attention Transformer",
-      "url": "https://arxiv.org/abs/1907.01470",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2026-12-06T04:26:48.600041+05:30"
-    },
-    {
-      "id": 18,
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "source": "Google DeepMind News",
-      "category": "Coding",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "published_at": "2026-12-06T04:26:48.600048+05:30"
-    },
-    {
-      "id": 19,
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "published_at": "2026-12-06T04:26:48.600061+05:30"
-    },
-    {
-      "id": 20,
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600071+05:30"
+      "published_at": "2026-12-06T09:17:20.511703+05:30"
     },
     {
-      "id": 21,
+      "id": 18,
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600080+05:30"
+      "published_at": "2026-12-06T09:17:20.511713+05:30"
     },
     {
-      "id": 22,
+      "id": 19,
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600089+05:30"
+      "published_at": "2026-12-06T09:17:20.511723+05:30"
+    },
+    {
+      "id": 20,
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "source": "Google DeepMind News",
+      "category": "Coding",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "published_at": "2026-12-06T09:17:20.511730+05:30"
+    },
+    {
+      "id": 21,
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "published_at": "2026-12-06T09:17:20.511744+05:30"
+    },
+    {
+      "id": 22,
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison's Weblog",
+      "category": "Coding",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, ",
+      "published_at": "2026-12-06T09:17:20.511754+05:30"
     },
     {
       "id": 23,
-      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com",
-      "published_at": "2026-12-06T04:26:48.600105+05:30"
-    },
-    {
-      "id": 24,
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "source": "Simon Willison's Weblog",
       "category": "Research",
       "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa",
-      "published_at": "2026-12-06T04:26:48.600142+05:30"
+      "published_at": "2026-12-06T09:17:20.511806+05:30"
     },
     {
-      "id": 25,
+      "id": 24,
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (add",
-      "published_at": "2026-12-06T04:26:48.600153+05:30"
+      "published_at": "2026-12-06T09:17:20.511818+05:30"
     },
     {
-      "id": 26,
+      "id": 25,
       "title": "datasette-graphql 3.1a0",
       "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 ",
-      "published_at": "2026-12-06T04:26:48.600163+05:30"
+      "published_at": "2026-12-06T09:17:20.511828+05:30"
     },
     {
-      "id": 27,
+      "id": 26,
       "title": "datasette 1.0a47",
       "url": "https://simonwillison.net/2026/Dec/2/datasette/",
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the re",
-      "published_at": "2026-12-06T04:26:48.600169+05:30"
+      "published_at": "2026-12-06T09:17:20.511835+05:30"
     },
     {
-      "id": 28,
+      "id": 27,
       "title": "datasette 1.0a46",
       "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format t",
-      "published_at": "2026-12-06T04:26:48.600177+05:30"
+      "published_at": "2026-12-06T09:17:20.511843+05:30"
     },
     {
-      "id": 29,
+      "id": 28,
       "title": "AT Protocol: The Spaces Public Beta is Now Live",
       "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
       "source": "Simon Willison's Weblog",
       "category": "Research",
       "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for priv",
-      "published_at": "2026-12-06T04:26:48.600214+05:30"
+      "published_at": "2026-12-06T09:17:20.511883+05:30"
     },
     {
-      "id": 30,
+      "id": 29,
       "title": "datasette 1.0a45",
       "url": "https://simonwillison.net/2026/Dec/1/datasette/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature. Here's what it looks like on a table: Tags:",
-      "published_at": "2026-12-06T04:26:48.600226+05:30"
+      "published_at": "2026-12-06T09:17:20.511898+05:30"
+    },
+    {
+      "id": 30,
+      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com",
+      "published_at": "2026-12-06T09:17:20.511914+05:30"
     },
     {
       "id": 31,
@@ -283,7 +283,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-      "published_at": "2026-12-06T04:26:48.600244+05:30"
+      "published_at": "2026-12-06T09:17:20.511932+05:30"
     },
     {
       "id": 32,
@@ -292,7 +292,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 268.6k stars · Python — The agent that grows with you",
-      "published_at": "2026-12-06T04:26:48.600255+05:30"
+      "published_at": "2026-12-06T09:17:20.511943+05:30"
     },
     {
       "id": 33,
@@ -300,8 +300,8 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 217.2k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "published_at": "2026-12-06T04:26:48.600264+05:30"
+      "summary": "⭐ 217.3k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2026-12-06T09:17:20.511953+05:30"
     },
     {
       "id": 34,
@@ -310,7 +310,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 150.4k stars · Python — The agent engineering platform.",
-      "published_at": "2026-12-06T04:26:48.600277+05:30"
+      "published_at": "2026-12-06T09:17:20.511966+05:30"
     },
     {
       "id": 35,
@@ -319,7 +319,7 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 125.1k stars · Go — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "published_at": "2026-12-06T04:26:48.600284+05:30"
+      "published_at": "2026-12-06T09:17:20.511974+05:30"
     },
     {
       "id": 36,
@@ -327,8 +327,8 @@
       "url": "https://huggingface.co/models/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 5,149 likes · 63,617 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-06T04:26:48.600292+05:30"
+      "summary": "🔥 Trending on Hugging Face · 5,273 likes · 63,617 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-06T09:17:20.511981+05:30"
     },
     {
       "id": 37,
@@ -336,8 +336,8 @@
       "url": "https://huggingface.co/models/Amazon-FMR/Ergo",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 2,357 likes · 20,274 downloads · Task: text-generation",
-      "published_at": "2026-12-06T04:26:48.600303+05:30"
+      "summary": "🔥 Trending on Hugging Face · 2,389 likes · 20,274 downloads · Task: text-generation",
+      "published_at": "2026-12-06T09:17:20.511993+05:30"
     },
     {
       "id": 38,
@@ -345,8 +345,8 @@
       "url": "https://huggingface.co/models/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,798 likes · 7,423,061 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-06T04:26:48.600314+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,854 likes · 7,423,061 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-06T09:17:20.512000+05:30"
     },
     {
       "id": 39,
@@ -354,8 +354,8 @@
       "url": "https://huggingface.co/models/baidu/Unlimited-SVG",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,926 likes · 24,016 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-06T04:26:48.600324+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,952 likes · 24,016 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-06T09:17:20.512008+05:30"
     },
     {
       "id": 40,
@@ -363,8 +363,8 @@
       "url": "https://huggingface.co/models/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 3,998 likes · 335,645 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-06T04:26:48.600331+05:30"
+      "summary": "🔥 Trending on Hugging Face · 4,013 likes · 335,645 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-06T09:17:20.512016+05:30"
     },
     {
       "id": 41,
@@ -372,8 +372,8 @@
       "url": "https://huggingface.co/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,288 likes · 1,100,607 downloads · Task: text-generation",
-      "published_at": "2026-12-06T04:26:48.600343+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,305 likes · 1,100,607 downloads · Task: text-generation",
+      "published_at": "2026-12-06T09:17:20.512027+05:30"
     },
     {
       "id": 42,
@@ -381,17 +381,17 @@
       "url": "https://huggingface.co/models/ibm-granite/granite-docling-v2-2b",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 555 likes · 10,472 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-06T04:26:48.600350+05:30"
+      "summary": "🔥 Trending on Hugging Face · 568 likes · 10,472 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-06T09:17:20.512035+05:30"
     },
     {
       "id": 43,
-      "title": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/models/kandinskylab/Kandinsky-ImageSR-2.0",
+      "title": "HF Model: google/cellgemma-e4b",
+      "url": "https://huggingface.co/models/google/cellgemma-e4b",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 775 likes · 9,381 downloads · Task: image-to-image",
-      "published_at": "2026-12-06T04:26:48.600358+05:30"
+      "summary": "🔥 Trending on Hugging Face · 595 likes · 12,619 downloads · Task: text-generation",
+      "published_at": "2026-12-06T09:17:20.512046+05:30"
     },
     {
       "id": 44,
@@ -400,151 +400,151 @@
       "source": "AI | The Verge",
       "category": "Writing",
       "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
-      "published_at": "2026-12-06T04:26:48.600365+05:30"
+      "published_at": "2026-12-06T09:17:20.512054+05:30"
     },
     {
       "id": 45,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2026-12-06T09:17:20.512064+05:30"
+    },
+    {
+      "id": 46,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2026-12-06T09:17:20.512074+05:30"
+    },
+    {
+      "id": 47,
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2026-12-06T09:17:20.512084+05:30"
+    },
+    {
+      "id": 48,
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2026-12-06T09:17:20.512095+05:30"
+    },
+    {
+      "id": 49,
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
       "category": "Products",
       "summary": "Comments",
-      "published_at": "2026-12-06T04:26:48.600370+05:30"
+      "published_at": "2026-12-06T09:17:20.512100+05:30"
     },
     {
-      "id": 46,
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": "Google DeepMind News",
-      "category": "Research",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "published_at": "2026-12-06T04:26:48.600382+05:30"
-    },
-    {
-      "id": 47,
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "source": "Google DeepMind News",
-      "category": "Video",
-      "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600389+05:30"
-    },
-    {
-      "id": 48,
+      "id": 50,
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600399+05:30"
+      "published_at": "2026-12-06T09:17:20.512111+05:30"
     },
     {
-      "id": 49,
+      "id": 51,
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600410+05:30"
+      "published_at": "2026-12-06T09:17:20.512122+05:30"
     },
     {
-      "id": 50,
-      "title": "Gemini 4 Argon Is Not What I Expected",
-      "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers 📝 Gemini 4 Argon + report are available here: https://deepmind.google/models/model-cards/gemini-4-argon/ https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf Sources: https://x.com/thebugged",
-      "published_at": "2026-12-06T04:26:48.600430+05:30"
+      "id": 52,
+      "title": "Opening the datasets behind our AI weather models",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "source": "Google DeepMind News",
+      "category": "Research",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "published_at": "2026-12-06T09:17:20.512134+05:30"
     },
     {
-      "id": 51,
+      "id": 53,
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "source": "Google DeepMind News",
+      "category": "Video",
+      "summary": "No summary available.",
+      "published_at": "2026-12-06T09:17:20.512141+05:30"
+    },
+    {
+      "id": 54,
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
       "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
       "source": "Simon Willison's Weblog",
       "category": "Image",
       "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of ",
-      "published_at": "2026-12-06T04:26:48.600441+05:30"
+      "published_at": "2026-12-06T09:17:20.512153+05:30"
     },
     {
-      "id": 52,
+      "id": 55,
+      "title": "Gemini 4 Argon Is Not What I Expected",
+      "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers 📝 Gemini 4 Argon + report are available here: https://deepmind.google/models/model-cards/gemini-4-argon/ https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf Sources: https://x.com/thebugged",
+      "published_at": "2026-12-06T09:17:20.512172+05:30"
+    },
+    {
+      "id": 56,
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
       "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 4, 2026 — Is this loss?",
-      "published_at": "2026-12-06T04:26:48.600455+05:30"
+      "published_at": "2026-12-06T09:17:20.512186+05:30"
     },
     {
-      "id": 53,
+      "id": 57,
       "title": "[AINews] Bots drive Cognition to 78B, Baseten at 30B — Bots are Hot!",
       "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "published_at": "2026-12-06T04:26:48.600462+05:30"
+      "published_at": "2026-12-06T09:17:20.512194+05:30"
     },
     {
-      "id": 54,
+      "id": 58,
       "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
       "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-      "published_at": "2026-12-06T04:26:48.600472+05:30"
+      "published_at": "2026-12-06T09:17:20.512203+05:30"
     },
     {
-      "id": 55,
+      "id": 59,
       "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
       "url": "https://latent.space/p/canva/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "published_at": "2026-12-06T04:26:48.600480+05:30"
+      "published_at": "2026-12-06T09:17:20.512212+05:30"
     },
     {
-      "id": 56,
+      "id": 60,
       "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
       "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-      "published_at": "2026-12-06T04:26:48.600499+05:30"
-    },
-    {
-      "id": 57,
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "AI | The Verge",
-      "category": "Coding",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
-      "published_at": "2026-12-06T04:26:48.600507+05:30"
-    },
-    {
-      "id": 58,
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Chatbot/Assistant",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "published_at": "2026-12-06T04:26:48.600521+05:30"
-    },
-    {
-      "id": 59,
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Chatbot/Assistant",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "published_at": "2026-12-06T04:26:48.600537+05:30"
-    },
-    {
-      "id": 60,
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "source": "Ars Technica",
-      "category": "Image",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "published_at": "2026-12-06T04:26:48.600545+05:30"
+      "published_at": "2026-12-06T09:17:20.512231+05:30"
     },
     {
       "id": 61,
@@ -553,7 +553,7 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Research",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
-      "published_at": "2026-12-06T04:26:48.600570+05:30"
+      "published_at": "2026-12-06T09:17:20.512259+05:30"
     },
     {
       "id": 62,
@@ -562,7 +562,7 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Coding",
       "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "published_at": "2026-12-06T04:26:48.600578+05:30"
+      "published_at": "2026-12-06T09:17:20.512267+05:30"
     },
     {
       "id": 63,
@@ -571,187 +571,223 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Image",
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-      "published_at": "2026-12-06T04:26:48.600588+05:30"
+      "published_at": "2026-12-06T09:17:20.512278+05:30"
     },
     {
       "id": 64,
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind News",
-      "category": "Research",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "published_at": "2026-12-06T04:26:48.600601+05:30"
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "category": "Image",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "published_at": "2026-12-06T09:17:20.512285+05:30"
     },
     {
       "id": 65,
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind News",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Chatbot/Assistant",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "published_at": "2026-12-06T04:26:48.600614+05:30"
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "published_at": "2026-12-06T09:17:20.512300+05:30"
     },
     {
       "id": 66,
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600623+05:30"
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "category": "Chatbot/Assistant",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "published_at": "2026-12-06T09:17:20.512317+05:30"
     },
     {
       "id": 67,
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600632+05:30"
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "AI | The Verge",
+      "category": "Coding",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
+      "published_at": "2026-12-06T09:17:20.512326+05:30"
     },
     {
       "id": 68,
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600640+05:30"
-    },
-    {
-      "id": 69,
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600669+05:30"
-    },
-    {
-      "id": 70,
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "source": "Google DeepMind News",
-      "category": "Productivity",
-      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "published_at": "2026-12-06T04:26:48.600681+05:30"
-    },
-    {
-      "id": 71,
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "published_at": "2026-12-06T04:26:48.600694+05:30"
-    },
-    {
-      "id": 72,
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600703+05:30"
+      "published_at": "2026-12-06T09:17:20.512336+05:30"
     },
     {
-      "id": 73,
+      "id": 69,
       "title": "Evaluating agents entirely on the Hub",
       "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "source": "Hugging Face - Blog",
       "category": "Chatbot/Assistant",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600712+05:30"
+      "published_at": "2026-12-06T09:17:20.512346+05:30"
     },
     {
-      "id": 74,
+      "id": 70,
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "url": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face - Blog",
       "category": "Chatbot/Assistant",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600722+05:30"
+      "published_at": "2026-12-06T09:17:20.512356+05:30"
     },
     {
-      "id": 75,
+      "id": 71,
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600732+05:30"
+      "published_at": "2026-12-06T09:17:20.512366+05:30"
     },
     {
-      "id": 76,
+      "id": 72,
       "title": "How to build and maintain an agentic evaluation",
       "url": "https://huggingface.co/blog/agentic-evals",
       "source": "Hugging Face - Blog",
       "category": "Chatbot/Assistant",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600742+05:30"
+      "published_at": "2026-12-06T09:17:20.512376+05:30"
     },
     {
-      "id": 77,
+      "id": 73,
       "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
       "url": "https://huggingface.co/blog/harness-adapters-at-scale",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-06T04:26:48.600753+05:30"
+      "published_at": "2026-12-06T09:17:20.512387+05:30"
+    },
+    {
+      "id": 74,
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind News",
+      "category": "Research",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "published_at": "2026-12-06T09:17:20.512401+05:30"
+    },
+    {
+      "id": 75,
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind News",
+      "category": "Chatbot/Assistant",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "published_at": "2026-12-06T09:17:20.512415+05:30"
+    },
+    {
+      "id": 76,
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-06T09:17:20.512424+05:30"
+    },
+    {
+      "id": 77,
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-06T09:17:20.512434+05:30"
     },
     {
       "id": 78,
-      "title": "Claude’s New Discovery Is Not What You Think",
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf https://github.com/anthropics/formal-math/tree/main/lattices 🙏 We would li",
-      "published_at": "2026-12-06T04:26:48.600769+05:30"
+      "title": "Introducing Gemini 4 Hydrogen",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-06T09:17:20.512444+05:30"
     },
     {
       "id": 79,
-      "title": "Claude AI Solved The Secret Of Black Holes",
-      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
-      "source": "Two Minute Papers",
-      "category": "Research",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://www.anthropic.com/research/claude-black-hole-physics https://hexagonmath.org/2611.00175v1 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers pos",
-      "published_at": "2026-12-06T04:26:48.600795+05:30"
+      "title": "Gemini 4 Carbon is now available",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-06T09:17:20.512453+05:30"
     },
     {
       "id": 80,
-      "title": "DeepSeek's New AI Is An Absolute Monster",
-      "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers 📝 DeepSeek v4.1 Flash 1017 is available here: https://api-docs.deepseek.com/news/news261017/ Sources: https://x.com/marcthecreatorr/status/2111427716142571554/video/1 https://x.com/olezhavich/status/211289779102226481",
-      "published_at": "2026-12-06T04:26:48.600813+05:30"
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "source": "Google DeepMind News",
+      "category": "Productivity",
+      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "published_at": "2026-12-06T09:17:20.512466+05:30"
     },
     {
       "id": 81,
+      "title": "Genie 4: A new generation of world simulation",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "published_at": "2026-12-06T09:17:20.512479+05:30"
+    },
+    {
+      "id": 82,
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features dat",
-      "published_at": "2026-12-06T04:26:48.600822+05:30"
+      "published_at": "2026-12-06T09:17:20.512489+05:30"
     },
     {
-      "id": 82,
+      "id": 83,
       "title": "Datasette Charts: Datasette Advent Day 2",
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, c",
-      "published_at": "2026-12-06T04:26:48.600830+05:30"
+      "published_at": "2026-12-06T09:17:20.512496+05:30"
     },
     {
-      "id": 83,
+      "id": 84,
       "title": "Week Progress",
       "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress thr",
-      "published_at": "2026-12-06T04:26:48.600836+05:30"
+      "published_at": "2026-12-06T09:17:20.512503+05:30"
+    },
+    {
+      "id": 85,
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf https://github.com/anthropics/formal-math/tree/main/lattices 🙏 We would li",
+      "published_at": "2026-12-06T09:17:20.512519+05:30"
+    },
+    {
+      "id": 86,
+      "title": "Claude AI Solved The Secret Of Black Holes",
+      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+      "source": "Two Minute Papers",
+      "category": "Research",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://www.anthropic.com/research/claude-black-hole-physics https://hexagonmath.org/2611.00175v1 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers pos",
+      "published_at": "2026-12-06T09:17:20.512547+05:30"
+    },
+    {
+      "id": 87,
+      "title": "DeepSeek's New AI Is An Absolute Monster",
+      "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers 📝 DeepSeek v4.1 Flash 1017 is available here: https://api-docs.deepseek.com/news/news261017/ Sources: https://x.com/marcthecreatorr/status/2111427716142571554/video/1 https://x.com/olezhavich/status/211289779102226481",
+      "published_at": "2026-12-06T09:17:20.512565+05:30"
     }
   ]
 }
