@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T08:17:59.448322+05:30",
+  "last_updated": "2026-12-26T15:02:31.674303+05:30",
   "top_pick_ids": [
     1,
     2,
@@ -13,898 +13,898 @@
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic s",
-      "published_at": "2026-12-26T08:17:59.447351+05:30"
+      "published_at": "2026-12-26T15:02:31.673218+05:30"
     },
     {
       "id": 2,
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "url": "https://arxiv.org/abs/2612.37838",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
-      "published_at": "2026-12-26T08:17:59.447372+05:30"
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri",
+      "published_at": "2026-12-26T15:02:31.673241+05:30"
     },
     {
       "id": 3,
-      "title": "Pseudonymized entity resolution with large language models",
-      "url": "https://arxiv.org/abs/2612.38044",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+      "url": "https://arxiv.org/abs/2612.40043",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38044v1 Announce Type: new Abstract: Entity resolution identifies the records in a dataset that refer to the same real-world entity. Large language models (LLMs) have shown great promise for this task, matching records accurately without labeled training data. The most accurate models, ho",
-      "published_at": "2026-12-26T08:17:59.447386+05:30"
+      "summary": "arXiv:2612.40043v1 Announce Type: new Abstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fi",
+      "published_at": "2026-12-26T15:02:31.673250+05:30"
     },
     {
       "id": 4,
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "cs.CL updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
-      "published_at": "2026-12-26T08:17:59.447401+05:30"
+      "summary": "arXiv:2612.40127v1 Announce Type: new Abstract: AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in o",
+      "published_at": "2026-12-26T15:02:31.673254+05:30"
     },
     {
       "id": 5,
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.37882",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+      "url": "https://arxiv.org/abs/2612.40183",
+      "source": "cs.CL updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
-      "published_at": "2026-12-26T08:17:59.447412+05:30"
+      "summary": "arXiv:2612.40183v1 Announce Type: new Abstract: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write onc",
+      "published_at": "2026-12-26T15:02:31.673266+05:30"
     },
     {
       "id": 6,
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "url": "https://arxiv.org/abs/2612.37911",
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "url": "https://arxiv.org/abs/2612.40075",
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways",
-      "published_at": "2026-12-26T08:17:59.447425+05:30"
+      "summary": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play",
+      "published_at": "2026-12-26T15:02:31.673275+05:30"
     },
     {
       "id": 7,
-      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
-      "url": "https://arxiv.org/abs/2612.38043",
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well c",
-      "published_at": "2026-12-26T08:17:59.447449+05:30"
+      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der",
+      "published_at": "2026-12-26T15:02:31.673291+05:30"
     },
     {
       "id": 8,
-      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
-      "url": "https://arxiv.org/abs/2612.38052",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+      "url": "https://arxiv.org/abs/2612.39812",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to und",
-      "published_at": "2026-12-26T08:17:59.447461+05:30"
+      "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FO",
+      "published_at": "2026-12-26T15:02:31.673305+05:30"
     },
     {
       "id": 9,
-      "title": "Small Language Models as Autonomous Operational Agents",
-      "url": "https://arxiv.org/abs/2612.38017",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+      "url": "https://arxiv.org/abs/2612.40067",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the planning role in a production incident-response",
-      "published_at": "2026-12-26T08:17:59.447474+05:30"
+      "summary": "arXiv:2612.40067v1 Announce Type: new Abstract: Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critic",
+      "published_at": "2026-12-26T15:02:31.673315+05:30"
     },
     {
       "id": 10,
-      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
-      "url": "https://arxiv.org/abs/2612.38051",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+      "url": "https://arxiv.org/abs/2612.40128",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is a",
-      "published_at": "2026-12-26T08:17:59.447483+05:30"
+      "summary": "arXiv:2612.40128v1 Announce Type: new Abstract: Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on",
+      "published_at": "2026-12-26T15:02:31.673322+05:30"
     },
     {
       "id": 11,
-      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
-      "url": "https://arxiv.org/abs/2612.38062",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
+      "url": "https://arxiv.org/abs/2612.39838",
+      "source": "cs.CL updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural ",
-      "published_at": "2026-12-26T08:17:59.447494+05:30"
+      "summary": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Rob",
+      "published_at": "2026-12-26T15:02:31.673330+05:30"
     },
     {
       "id": 12,
-      "title": "(Why) Are AI Models Dishonest?",
-      "url": "https://arxiv.org/abs/2612.37768",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
-      "published_at": "2026-12-26T08:17:59.447503+05:30"
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hype",
+      "published_at": "2026-12-26T15:02:31.673338+05:30"
     },
     {
       "id": 13,
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
-      "published_at": "2026-12-26T08:17:59.447511+05:30"
+      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usag",
+      "published_at": "2026-12-26T15:02:31.673352+05:30"
     },
     {
       "id": 14,
-      "title": "Reveal Policies in Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.37904",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+      "url": "https://arxiv.org/abs/2612.39913",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, differ",
-      "published_at": "2026-12-26T08:17:59.447520+05:30"
+      "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under paralle",
+      "published_at": "2026-12-26T15:02:31.673363+05:30"
     },
     {
       "id": 15,
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "url": "https://arxiv.org/abs/2612.38007",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+      "url": "https://arxiv.org/abs/2612.39928",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this stru",
-      "published_at": "2026-12-26T08:17:59.447534+05:30"
+      "summary": "arXiv:2612.39928v1 Announce Type: new Abstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tab",
+      "published_at": "2026-12-26T15:02:31.673376+05:30"
     },
     {
       "id": 16,
-      "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
-      "url": "https://arxiv.org/abs/2612.38033",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
+      "url": "https://arxiv.org/abs/2612.40054",
+      "source": "cs.LG updates on arXiv.org",
       "category": "Research",
-      "summary": "arXiv:2612.38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike the rendered UI, however",
-      "published_at": "2026-12-26T08:17:59.447542+05:30"
+      "summary": "arXiv:2612.40054v1 Announce Type: new Abstract: Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a ben",
+      "published_at": "2026-12-26T15:02:31.673384+05:30"
     },
     {
       "id": 17,
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "url": "https://arxiv.org/abs/2612.39825",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and o",
+      "published_at": "2026-12-26T15:02:31.673392+05:30"
+    },
+    {
+      "id": 18,
+      "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+      "url": "https://arxiv.org/abs/2612.39960",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models vi",
+      "published_at": "2026-12-26T15:02:31.673410+05:30"
+    },
+    {
+      "id": 19,
+      "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+      "url": "https://arxiv.org/abs/2612.39962",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39962v1 Announce Type: new Abstract: A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a ",
+      "published_at": "2026-12-26T15:02:31.673445+05:30"
+    },
+    {
+      "id": 20,
+      "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+      "url": "https://arxiv.org/abs/2612.40022",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40022v1 Announce Type: new Abstract: Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs' appa",
+      "published_at": "2026-12-26T15:02:31.673462+05:30"
+    },
+    {
+      "id": 21,
+      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+      "url": "https://arxiv.org/abs/2612.40208",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40208v1 Announce Type: new Abstract: Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during ",
+      "published_at": "2026-12-26T15:02:31.673476+05:30"
+    },
+    {
+      "id": 22,
+      "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+      "url": "https://arxiv.org/abs/2612.40210",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40210v1 Announce Type: new Abstract: We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored. FinD",
+      "published_at": "2026-12-26T15:02:31.673488+05:30"
+    },
+    {
+      "id": 23,
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39937",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Fra",
+      "published_at": "2026-12-26T15:02:31.673502+05:30"
+    },
+    {
+      "id": 24,
+      "title": "Inference-Time Attention Manipulation",
+      "url": "https://arxiv.org/abs/2612.39943",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention mani",
+      "published_at": "2026-12-26T15:02:31.673518+05:30"
+    },
+    {
+      "id": 25,
+      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+      "url": "https://arxiv.org/abs/2612.40053",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40053v1 Announce Type: new Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrate",
+      "published_at": "2026-12-26T15:02:31.673521+05:30"
+    },
+    {
+      "id": 26,
+      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "url": "https://arxiv.org/abs/2612.40152",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key fa",
+      "published_at": "2026-12-26T15:02:31.673534+05:30"
+    },
+    {
+      "id": 27,
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 181.5k stars · MDX — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "published_at": "2026-12-26T08:17:59.447558+05:30"
+      "summary": "⭐ 181.6k stars · MDX — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "published_at": "2026-12-26T15:02:31.673548+05:30"
     },
     {
-      "id": 18,
-      "title": "Rethinking Abstraction in AI",
-      "url": "https://arxiv.org/abs/2612.37879",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
-      "published_at": "2026-12-26T08:17:59.447605+05:30"
-    },
-    {
-      "id": 19,
+      "id": 28,
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-m",
-      "published_at": "2026-12-26T08:17:59.447613+05:30"
+      "published_at": "2026-12-26T15:02:31.673557+05:30"
     },
     {
-      "id": 20,
+      "id": 29,
       "title": "llm-anthropic 0.32",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "source": "Simon Willison's Weblog",
       "category": "Other",
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
-      "published_at": "2026-12-26T08:17:59.447622+05:30"
+      "published_at": "2026-12-26T15:02:31.673566+05:30"
     },
     {
-      "id": 21,
+      "id": 30,
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "url": "https://arxiv.org/abs/2612.39772",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prov",
+      "published_at": "2026-12-26T15:02:31.673576+05:30"
+    },
+    {
+      "id": 31,
+      "title": "Scaling Laws of Machine Learning Conference Peer Review",
+      "url": "https://arxiv.org/abs/2612.39915",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39915v1 Announce Type: new Abstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a",
+      "published_at": "2026-12-26T15:02:31.673590+05:30"
+    },
+    {
+      "id": 32,
+      "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+      "url": "https://arxiv.org/abs/2612.39959",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39959v1 Announce Type: new Abstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can pro",
+      "published_at": "2026-12-26T15:02:31.673599+05:30"
+    },
+    {
+      "id": 33,
+      "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+      "url": "https://arxiv.org/abs/2612.39979",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39979v1 Announce Type: new Abstract: Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical methods. The vast majority of prior work in this field",
+      "published_at": "2026-12-26T15:02:31.673611+05:30"
+    },
+    {
+      "id": 34,
+      "title": "Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information",
+      "url": "https://arxiv.org/abs/2612.40003",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40003v1 Announce Type: new Abstract: Machine unlearning is commonly framed as an approximation to retraining on the retained data. While prior literature typically characterizes unlearning as a tradeoff between computational efficiency and accuracy, this work reframes the task as an optim",
+      "published_at": "2026-12-26T15:02:31.673632+05:30"
+    },
+    {
+      "id": 35,
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "url": "https://arxiv.org/abs/2612.39779",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that r",
+      "published_at": "2026-12-26T15:02:31.673643+05:30"
+    },
+    {
+      "id": 36,
+      "title": "Domain Robust, Fast, And Compact Neural Language Models",
+      "url": "https://arxiv.org/abs/2612.39947",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39947v1 Announce Type: new Abstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust",
+      "published_at": "2026-12-26T15:02:31.673652+05:30"
+    },
+    {
+      "id": 37,
+      "title": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+      "url": "https://arxiv.org/abs/2612.39972",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39972v1 Announce Type: new Abstract: How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated beli",
+      "published_at": "2026-12-26T15:02:31.673663+05:30"
+    },
+    {
+      "id": 38,
+      "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
+      "url": "https://arxiv.org/abs/2612.39997",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39997v1 Announce Type: new Abstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline w",
+      "published_at": "2026-12-26T15:02:31.673670+05:30"
+    },
+    {
+      "id": 39,
+      "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+      "url": "https://arxiv.org/abs/2612.40094",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40094v1 Announce Type: new Abstract: Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 t",
+      "published_at": "2026-12-26T15:02:31.673676+05:30"
+    },
+    {
+      "id": 40,
+      "title": "Enhancing LLM Factuality for Structured Data",
+      "url": "https://arxiv.org/abs/2612.40200",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40200v1 Announce Type: new Abstract: Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/pro",
+      "published_at": "2026-12-26T15:02:31.673690+05:30"
+    },
+    {
+      "id": 41,
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask wheth",
+      "published_at": "2026-12-26T15:02:31.673705+05:30"
+    },
+    {
+      "id": 42,
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that ma",
+      "published_at": "2026-12-26T15:02:31.673716+05:30"
+    },
+    {
+      "id": 43,
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
       "url": "https://latent.space/p/ainews-claude-conjectures/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "published_at": "2026-12-26T08:17:59.447634+05:30"
+      "published_at": "2026-12-26T15:02:31.673729+05:30"
     },
     {
-      "id": 22,
+      "id": 44,
       "title": "Comfy-Org/ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 153.1k stars · Python — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "published_at": "2026-12-26T08:17:59.447639+05:30"
+      "published_at": "2026-12-26T15:02:31.673734+05:30"
     },
     {
-      "id": 23,
+      "id": 45,
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Image",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "published_at": "2026-12-26T08:17:59.447645+05:30"
+      "published_at": "2026-12-26T15:02:31.673739+05:30"
     },
     {
-      "id": 24,
+      "id": 46,
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "source": "AI | The Verge",
       "category": "Other",
       "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
-      "published_at": "2026-12-26T08:17:59.447671+05:30"
+      "published_at": "2026-12-26T15:02:31.673756+05:30"
     },
     {
-      "id": 25,
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.447678+05:30"
-    },
-    {
-      "id": 26,
-      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-      "url": "https://arxiv.org/abs/2612.37956",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: mon",
-      "published_at": "2026-12-26T08:17:59.447700+05:30"
-    },
-    {
-      "id": 27,
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "url": "https://arxiv.org/abs/2612.37982",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success r",
-      "published_at": "2026-12-26T08:17:59.447711+05:30"
-    },
-    {
-      "id": 28,
+      "id": 47,
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, wh",
-      "published_at": "2026-12-26T08:17:59.447716+05:30"
+      "published_at": "2026-12-26T15:02:31.673761+05:30"
     },
     {
-      "id": 29,
+      "id": 48,
       "title": "datasette-export-database 0.3a3",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "published_at": "2026-12-26T08:17:59.447720+05:30"
+      "published_at": "2026-12-26T15:02:31.673765+05:30"
     },
     {
-      "id": 30,
+      "id": 49,
       "title": "Quoting Artificial Analysis",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "source": "Simon Willison's Weblog",
       "category": "Image",
       "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable ",
-      "published_at": "2026-12-26T08:17:59.447728+05:30"
+      "published_at": "2026-12-26T15:02:31.673774+05:30"
     },
     {
-      "id": 31,
+      "id": 50,
+      "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+      "url": "https://arxiv.org/abs/2612.40000",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40000v1 Announce Type: new Abstract: A search agent is expected to look up what it does not know. Often it arrives with a good hunch: a number from the answer. In 1,499 recorded sessions of four language models on everyday questions, the first queries, written before any result, contain a",
+      "published_at": "2026-12-26T15:02:31.673784+05:30"
+    },
+    {
+      "id": 51,
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.40097",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40097v1 Announce Type: new Abstract: LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to c",
+      "published_at": "2026-12-26T15:02:31.673798+05:30"
+    },
+    {
+      "id": 52,
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+      "url": "https://arxiv.org/abs/2612.40121",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40121v1 Announce Type: new Abstract: Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard text-searc",
+      "published_at": "2026-12-26T15:02:31.673810+05:30"
+    },
+    {
+      "id": 53,
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating",
+      "published_at": "2026-12-26T15:02:31.673826+05:30"
+    },
+    {
+      "id": 54,
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.39857",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates g",
+      "published_at": "2026-12-26T15:02:31.673835+05:30"
+    },
+    {
+      "id": 55,
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39938v1 Announce Type: new Abstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to s",
+      "published_at": "2026-12-26T15:02:31.673840+05:30"
+    },
+    {
+      "id": 56,
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://arxiv.org/abs/2612.40074",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the mean",
+      "published_at": "2026-12-26T15:02:31.673853+05:30"
+    },
+    {
+      "id": 57,
+      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+      "url": "https://arxiv.org/abs/2612.40123",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40123v1 Announce Type: new Abstract: We consider an agent who acts autonomously in a finite-state system, executing actions to change the system's state. Starting in a unique initial state, the task of the agent is to execute a sequence of actions, such that the system reaches some goal s",
+      "published_at": "2026-12-26T15:02:31.673861+05:30"
+    },
+    {
+      "id": 58,
+      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+      "url": "https://arxiv.org/abs/2612.40172",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retrainin",
+      "published_at": "2026-12-26T15:02:31.673873+05:30"
+    },
+    {
+      "id": 59,
       "title": "DeepMind’s New AI Just Changed The AI Race",
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "source": "Two Minute Papers",
       "category": "Coding",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable",
-      "published_at": "2026-12-26T08:17:59.447748+05:30"
+      "published_at": "2026-12-26T15:02:31.673894+05:30"
     },
     {
-      "id": 32,
+      "id": 60,
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-26T15:02:31.673902+05:30"
+    },
+    {
+      "id": 61,
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "published_at": "2026-12-26T08:17:59.447753+05:30"
+      "published_at": "2026-12-26T15:02:31.673907+05:30"
     },
     {
-      "id": 33,
+      "id": 62,
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "published_at": "2026-12-26T08:17:59.447767+05:30"
+      "published_at": "2026-12-26T15:02:31.673922+05:30"
     },
     {
-      "id": 34,
+      "id": 63,
       "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
       "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-      "published_at": "2026-12-26T08:17:59.447774+05:30"
+      "published_at": "2026-12-26T15:02:31.673929+05:30"
     },
     {
-      "id": 35,
+      "id": 64,
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 188.7k stars · Python — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "published_at": "2026-12-26T08:17:59.447777+05:30"
+      "published_at": "2026-12-26T15:02:31.673933+05:30"
     },
     {
-      "id": 36,
+      "id": 65,
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 163.7k stars · Python — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "published_at": "2026-12-26T08:17:59.447788+05:30"
+      "published_at": "2026-12-26T15:02:31.673944+05:30"
     },
     {
-      "id": 37,
+      "id": 66,
       "title": "HF Model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 5,107 likes · 210,061 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.447793+05:30"
+      "summary": "🔥 Trending on Hugging Face · 5,126 likes · 210,061 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-26T15:02:31.673950+05:30"
     },
     {
-      "id": 38,
+      "id": 67,
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Image",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "published_at": "2026-12-26T08:17:59.447800+05:30"
+      "published_at": "2026-12-26T15:02:31.673957+05:30"
     },
     {
-      "id": 39,
+      "id": 68,
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Coding",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "published_at": "2026-12-26T08:17:59.447804+05:30"
+      "published_at": "2026-12-26T15:02:31.673962+05:30"
     },
     {
-      "id": 40,
+      "id": 69,
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Image",
       "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "published_at": "2026-12-26T08:17:59.447809+05:30"
+      "published_at": "2026-12-26T15:02:31.673967+05:30"
     },
     {
-      "id": 41,
+      "id": 70,
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Other",
       "summary": "Pricing will remain the same for both models.",
-      "published_at": "2026-12-26T08:17:59.447818+05:30"
+      "published_at": "2026-12-26T15:02:31.673976+05:30"
     },
     {
-      "id": 42,
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "AI | The Verge",
-      "category": "Chatbot/Assistant",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
-      "published_at": "2026-12-26T08:17:59.447835+05:30"
-    },
-    {
-      "id": 43,
+      "id": 71,
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Research",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
-      "published_at": "2026-12-26T08:17:59.447854+05:30"
+      "published_at": "2026-12-26T15:02:31.673996+05:30"
     },
     {
-      "id": 44,
+      "id": 72,
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "AI | The Verge",
+      "category": "Chatbot/Assistant",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "published_at": "2026-12-26T15:02:31.674014+05:30"
+    },
+    {
+      "id": 73,
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.447861+05:30"
+      "published_at": "2026-12-26T15:02:31.674022+05:30"
     },
     {
-      "id": 45,
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.447868+05:30"
+      "id": 74,
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison's Weblog",
+      "category": "Image",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you ne",
+      "published_at": "2026-12-26T15:02:31.674032+05:30"
     },
     {
-      "id": 46,
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind News",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.447874+05:30"
-    },
-    {
-      "id": 47,
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "url": "https://arxiv.org/abs/2612.37899",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an ",
-      "published_at": "2026-12-26T08:17:59.447885+05:30"
-    },
-    {
-      "id": 48,
-      "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
-      "url": "https://arxiv.org/abs/2612.38067",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.38067v1 Announce Type: new Abstract: Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (generated during planning) and (2) change their execution schedules, actions, plans or goals i",
-      "published_at": "2026-12-26T08:17:59.447915+05:30"
-    },
-    {
-      "id": 49,
+      "id": 75,
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
-      "published_at": "2026-12-26T08:17:59.447923+05:30"
+      "published_at": "2026-12-26T15:02:31.674040+05:30"
     },
     {
-      "id": 50,
+      "id": 76,
       "title": "datasette-import-from-url 0.1a1",
       "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette",
-      "published_at": "2026-12-26T08:17:59.447927+05:30"
+      "published_at": "2026-12-26T15:02:31.674045+05:30"
     },
     {
-      "id": 51,
+      "id": 77,
       "title": "datasette-open-data-search 0.1a0",
       "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette",
-      "published_at": "2026-12-26T08:17:59.447931+05:30"
+      "published_at": "2026-12-26T15:02:31.674049+05:30"
     },
     {
-      "id": 52,
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison's Weblog",
-      "category": "Coding",
-      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = ",
-      "published_at": "2026-12-26T08:17:59.447937+05:30"
+      "id": 78,
+      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+      "url": "https://arxiv.org/abs/2612.39832",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. ",
+      "published_at": "2026-12-26T15:02:31.674063+05:30"
     },
     {
-      "id": 53,
+      "id": 79,
+      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+      "url": "https://arxiv.org/abs/2612.39875",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one sma",
+      "published_at": "2026-12-26T15:02:31.674072+05:30"
+    },
+    {
+      "id": 80,
+      "title": "Learning with Erasures",
+      "url": "https://arxiv.org/abs/2612.39885",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability q, and the goal is to predict on fully observed inputs. Which concept",
+      "published_at": "2026-12-26T15:02:31.674082+05:30"
+    },
+    {
+      "id": 81,
+      "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+      "url": "https://arxiv.org/abs/2612.39951",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen",
+      "published_at": "2026-12-26T15:02:31.674096+05:30"
+    },
+    {
+      "id": 82,
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "url": "https://arxiv.org/abs/2612.40122",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40122v1 Announce Type: new Abstract: Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from co",
+      "published_at": "2026-12-26T15:02:31.674105+05:30"
+    },
+    {
+      "id": 83,
+      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+      "url": "https://arxiv.org/abs/2612.39864",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39864v1 Announce Type: new Abstract: When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionn",
+      "published_at": "2026-12-26T15:02:31.674117+05:30"
+    },
+    {
+      "id": 84,
+      "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+      "url": "https://arxiv.org/abs/2612.39880",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score exclu",
+      "published_at": "2026-12-26T15:02:31.674128+05:30"
+    },
+    {
+      "id": 85,
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) ",
+      "published_at": "2026-12-26T15:02:31.674138+05:30"
+    },
+    {
+      "id": 86,
+      "title": "Agentic AI in Project Management",
+      "url": "https://arxiv.org/abs/2612.40131",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40131v1 Announce Type: new Abstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis towa",
+      "published_at": "2026-12-26T15:02:31.674144+05:30"
+    },
+    {
+      "id": 87,
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+      "url": "https://arxiv.org/abs/2612.40230",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to m agents; after asynchronous revocation, agent i may execute up to K_i N_0 stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets K N_0^m, attribution meaning",
+      "published_at": "2026-12-26T15:02:31.674194+05:30"
+    },
+    {
+      "id": 88,
       "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
       "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
       "source": "Two Minute Papers",
       "category": "Coding",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com",
-      "published_at": "2026-12-26T08:17:59.447947+05:30"
+      "published_at": "2026-12-26T15:02:31.674205+05:30"
     },
     {
-      "id": 54,
+      "id": 89,
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-26T15:02:31.674213+05:30"
+    },
+    {
+      "id": 90,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind News",
+      "category": "Other",
+      "summary": "No summary available.",
+      "published_at": "2026-12-26T15:02:31.674220+05:30"
+    },
+    {
+      "id": 91,
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "url": "https://latent.space/p/ainews-agent-oversight/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "published_at": "2026-12-26T08:17:59.447958+05:30"
+      "published_at": "2026-12-26T15:02:31.674233+05:30"
     },
     {
-      "id": 55,
+      "id": 92,
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 343.7k stars · Shell — An agentic skills framework & software development methodology that works.",
-      "published_at": "2026-12-26T08:17:59.447968+05:30"
+      "summary": "⭐ 343.9k stars · Shell — An agentic skills framework & software development methodology that works.",
+      "published_at": "2026-12-26T15:02:31.674243+05:30"
     },
     {
-      "id": 56,
+      "id": 93,
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 276.3k stars · Python — The agent that grows with you",
-      "published_at": "2026-12-26T08:17:59.447975+05:30"
+      "published_at": "2026-12-26T15:02:31.674251+05:30"
     },
     {
-      "id": 57,
+      "id": 94,
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 224.0k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "published_at": "2026-12-26T08:17:59.447981+05:30"
+      "summary": "⭐ 224.1k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2026-12-26T15:02:31.674259+05:30"
     },
     {
-      "id": 58,
+      "id": 95,
       "title": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 151.2k stars · Python — The agent engineering platform.",
-      "published_at": "2026-12-26T08:17:59.447990+05:30"
+      "published_at": "2026-12-26T15:02:31.674268+05:30"
     },
     {
-      "id": 59,
+      "id": 96,
       "title": "HF Model: meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/models/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,932 likes · 64,525 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.447995+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,956 likes · 64,525 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-26T15:02:31.674274+05:30"
     },
     {
-      "id": 60,
+      "id": 97,
       "title": "HF Model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 2,781 likes · 47,052 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.448000+05:30"
+      "summary": "🔥 Trending on Hugging Face · 2,792 likes · 47,052 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-26T15:02:31.674279+05:30"
     },
     {
-      "id": 61,
+      "id": 98,
       "title": "HF Model: zai-org/GLM-5.4",
       "url": "https://huggingface.co/models/zai-org/GLM-5.4",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 861 likes · 9,103 downloads · Task: text-generation",
-      "published_at": "2026-12-26T08:17:59.448007+05:30"
+      "summary": "🔥 Trending on Hugging Face · 883 likes · 9,103 downloads · Task: text-generation",
+      "published_at": "2026-12-26T15:02:31.674287+05:30"
     },
     {
-      "id": 62,
+      "id": 99,
       "title": "HF Model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,094 likes · 18,818 downloads · Task: text-generation",
-      "published_at": "2026-12-26T08:17:59.448016+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,103 likes · 18,818 downloads · Task: text-generation",
+      "published_at": "2026-12-26T15:02:31.674296+05:30"
     },
     {
-      "id": 63,
+      "id": 100,
       "title": "HF Model: Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/models/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 11,731 likes · 536,454 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.448020+05:30"
-    },
-    {
-      "id": 64,
-      "title": "HF Model: unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "url": "https://huggingface.co/models/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "source": "Hugging Face Blog",
-      "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 962 likes · 3,129,709 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.448025+05:30"
-    },
-    {
-      "id": 65,
-      "title": "HF Model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "url": "https://huggingface.co/models/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "source": "Hugging Face Blog",
-      "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,106 likes · 3,696,798 downloads · Task: image-text-to-text",
-      "published_at": "2026-12-26T08:17:59.448030+05:30"
-    },
-    {
-      "id": 66,
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Chatbot/Assistant",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "published_at": "2026-12-26T08:17:59.448041+05:30"
-    },
-    {
-      "id": 67,
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Productivity",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "published_at": "2026-12-26T08:17:59.448051+05:30"
-    },
-    {
-      "id": 68,
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "AI | The Verge",
-      "category": "Chatbot/Assistant",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
-      "published_at": "2026-12-26T08:17:59.448069+05:30"
-    },
-    {
-      "id": 69,
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "AI | The Verge",
-      "category": "Coding",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
-      "published_at": "2026-12-26T08:17:59.448075+05:30"
-    },
-    {
-      "id": 70,
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2026-12-26T08:17:59.448079+05:30"
-    },
-    {
-      "id": 71,
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2026-12-26T08:17:59.448086+05:30"
-    },
-    {
-      "id": 72,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2026-12-26T08:17:59.448092+05:30"
-    },
-    {
-      "id": 73,
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "category": "Coding",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
-      "published_at": "2026-12-26T08:17:59.448098+05:30"
-    },
-    {
-      "id": 74,
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face - Blog",
-      "category": "Coding",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448101+05:30"
-    },
-    {
-      "id": 75,
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "source": "Simon Willison's Weblog",
-      "category": "Coding",
-      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with ",
-      "published_at": "2026-12-26T08:17:59.448108+05:30"
-    },
-    {
-      "id": 76,
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "source": "Simon Willison's Weblog",
-      "category": "Coding",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
-      "published_at": "2026-12-26T08:17:59.448112+05:30"
-    },
-    {
-      "id": 77,
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison's Weblog",
-      "category": "Writing",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
-      "published_at": "2026-12-26T08:17:59.448117+05:30"
-    },
-    {
-      "id": 78,
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "url": "https://latent.space/p/openai-agentic-modes/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "published_at": "2026-12-26T08:17:59.448122+05:30"
-    },
-    {
-      "id": 79,
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "published_at": "2026-12-26T08:17:59.448132+05:30"
-    },
-    {
-      "id": 80,
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-      "published_at": "2026-12-26T08:17:59.448143+05:30"
-    },
-    {
-      "id": 81,
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "published_at": "2026-12-26T08:17:59.448154+05:30"
-    },
-    {
-      "id": 82,
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "url": "https://latent.space/p/langchain-agents/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-      "published_at": "2026-12-26T08:17:59.448157+05:30"
-    },
-    {
-      "id": 83,
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "published_at": "2026-12-26T08:17:59.448176+05:30"
-    },
-    {
-      "id": 84,
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "published_at": "2026-12-26T08:17:59.448185+05:30"
-    },
-    {
-      "id": 85,
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "published_at": "2026-12-26T08:17:59.448199+05:30"
-    },
-    {
-      "id": 86,
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-      "published_at": "2026-12-26T08:17:59.448210+05:30"
-    },
-    {
-      "id": 87,
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "published_at": "2026-12-26T08:17:59.448215+05:30"
-    },
-    {
-      "id": 88,
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Coding",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "published_at": "2026-12-26T08:17:59.448220+05:30"
-    },
-    {
-      "id": 89,
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Image",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "published_at": "2026-12-26T08:17:59.448227+05:30"
-    },
-    {
-      "id": 90,
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Chatbot/Assistant",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "published_at": "2026-12-26T08:17:59.448239+05:30"
-    },
-    {
-      "id": 91,
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Coding",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "published_at": "2026-12-26T08:17:59.448242+05:30"
-    },
-    {
-      "id": 92,
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "AI | The Verge",
-      "category": "Writing",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
-      "published_at": "2026-12-26T08:17:59.448247+05:30"
-    },
-    {
-      "id": 93,
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "AI | The Verge",
-      "category": "Other",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
-      "published_at": "2026-12-26T08:17:59.448261+05:30"
-    },
-    {
-      "id": 94,
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "category": "Other",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-      "published_at": "2026-12-26T08:17:59.448280+05:30"
-    },
-    {
-      "id": 95,
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "category": "Coding",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
-      "published_at": "2026-12-26T08:17:59.448287+05:30"
-    },
-    {
-      "id": 96,
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face - Blog",
-      "category": "Chatbot/Assistant",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448295+05:30"
-    },
-    {
-      "id": 97,
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face - Blog",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448301+05:30"
-    },
-    {
-      "id": 98,
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face - Blog",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448308+05:30"
-    },
-    {
-      "id": 99,
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face - Blog",
-      "category": "Audio",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448313+05:30"
-    },
-    {
-      "id": 100,
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face - Blog",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2026-12-26T08:17:59.448321+05:30"
+      "summary": "🔥 Trending on Hugging Face · 11,755 likes · 536,454 downloads · Task: image-text-to-text",
+      "published_at": "2026-12-26T15:02:31.674301+05:30"
     }
   ]
 }
