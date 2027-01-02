@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T21:31:16.851822+05:30",
+  "last_updated": "2027-01-03T02:56:43.301465+05:30",
   "top_pick_ids": [
     1,
     2,
@@ -13,7 +13,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI",
-      "published_at": "2027-01-02T21:31:16.850676+05:30"
+      "published_at": "2027-01-03T02:56:43.300303+05:30"
     },
     {
       "id": 2,
@@ -22,25 +22,25 @@
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Proje",
-      "published_at": "2027-01-02T21:31:16.850701+05:30"
+      "published_at": "2027-01-03T02:56:43.300328+05:30"
     },
     {
       "id": 3,
-      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-      "url": "https://arxiv.org/abs/2612.49335",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplex",
-      "published_at": "2027-01-02T21:31:16.850715+05:30"
-    },
-    {
-      "id": 4,
       "title": "Grok 5 and River-1-Base",
       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5. Their internal benchmarks ",
-      "published_at": "2027-01-02T21:31:16.850746+05:30"
+      "published_at": "2027-01-03T02:56:43.300364+05:30"
+    },
+    {
+      "id": 4,
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplex",
+      "published_at": "2027-01-03T02:56:43.300376+05:30"
     },
     {
       "id": 5,
@@ -49,25 +49,25 @@
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
       "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, ",
-      "published_at": "2027-01-02T21:31:16.850767+05:30"
+      "published_at": "2027-01-03T02:56:43.300398+05:30"
     },
     {
       "id": 6,
-      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
-      "url": "https://arxiv.org/abs/2612.49532",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, ",
-      "published_at": "2027-01-02T21:31:16.850776+05:30"
-    },
-    {
-      "id": 7,
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
-      "published_at": "2027-01-02T21:31:16.850788+05:30"
+      "published_at": "2027-01-03T02:56:43.300411+05:30"
+    },
+    {
+      "id": 7,
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "url": "https://arxiv.org/abs/2612.49532",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, ",
+      "published_at": "2027-01-03T02:56:43.300420+05:30"
     },
     {
       "id": 8,
@@ -76,7 +76,7 @@
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
       "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the ",
-      "published_at": "2027-01-02T21:31:16.850822+05:30"
+      "published_at": "2027-01-03T02:56:43.300439+05:30"
     },
     {
       "id": 9,
@@ -85,7 +85,7 @@
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
       "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-cl",
-      "published_at": "2027-01-02T21:31:16.850848+05:30"
+      "published_at": "2027-01-03T02:56:43.300466+05:30"
     },
     {
       "id": 10,
@@ -94,7 +94,7 @@
       "source": "cs.AI updates on arXiv.org",
       "category": "Research",
       "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings ar",
-      "published_at": "2027-01-02T21:31:16.850865+05:30"
+      "published_at": "2027-01-03T02:56:43.300484+05:30"
     },
     {
       "id": 11,
@@ -103,52 +103,52 @@
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 182.0k stars · MDX — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "published_at": "2027-01-02T21:31:16.850883+05:30"
+      "published_at": "2027-01-03T02:56:43.300501+05:30"
     },
     {
       "id": 12,
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four re",
-      "published_at": "2027-01-02T21:31:16.850898+05:30"
-    },
-    {
-      "id": 13,
-      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.49306",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be esta",
-      "published_at": "2027-01-02T21:31:16.850909+05:30"
-    },
-    {
-      "id": 14,
-      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
-      "url": "https://arxiv.org/abs/2612.49496",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never in",
-      "published_at": "2027-01-02T21:31:16.850923+05:30"
-    },
-    {
-      "id": 15,
       "title": "unkernel",
       "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS. I've previously experimented with v86 for running Linux in WebAssembly, but that project em",
-      "published_at": "2027-01-02T21:31:16.850932+05:30"
+      "published_at": "2027-01-03T02:56:43.300511+05:30"
     },
     {
-      "id": 16,
+      "id": 13,
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-m",
-      "published_at": "2027-01-02T21:31:16.850942+05:30"
+      "published_at": "2027-01-03T02:56:43.300522+05:30"
+    },
+    {
+      "id": 14,
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four re",
+      "published_at": "2027-01-03T02:56:43.300537+05:30"
+    },
+    {
+      "id": 15,
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be esta",
+      "published_at": "2027-01-03T02:56:43.300548+05:30"
+    },
+    {
+      "id": 16,
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never in",
+      "published_at": "2027-01-03T02:56:43.300562+05:30"
     },
     {
       "id": 17,
@@ -157,7 +157,7 @@
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "published_at": "2027-01-02T21:31:16.850956+05:30"
+      "published_at": "2027-01-03T02:56:43.300576+05:30"
     },
     {
       "id": 18,
@@ -165,8 +165,8 @@
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 154.4k stars · Python — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "published_at": "2027-01-02T21:31:16.850963+05:30"
+      "summary": "⭐ 154.5k stars · Python — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "published_at": "2027-01-03T02:56:43.300583+05:30"
     },
     {
       "id": 19,
@@ -175,169 +175,169 @@
       "source": "AI | The Verge",
       "category": "Coding",
       "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
-      "published_at": "2027-01-02T21:31:16.850970+05:30"
+      "published_at": "2027-01-03T02:56:43.300591+05:30"
     },
     {
       "id": 20,
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "url": "https://arxiv.org/abs/2612.49216",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabular",
-      "published_at": "2027-01-02T21:31:16.850985+05:30"
+      "title": "LastKV is an LLM performance breakthrough (benchmarks)",
+      "url": "https://moritz.so/thoughts/lastkv-is-an-llm-performance-breakthrough-benchmarks/",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2027-01-03T02:56:43.300599+05:30"
     },
     {
       "id": 21,
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We de",
-      "published_at": "2027-01-02T21:31:16.850996+05:30"
-    },
-    {
-      "id": 22,
-      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
-      "url": "https://arxiv.org/abs/2612.49353",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to di",
-      "published_at": "2027-01-02T21:31:16.851008+05:30"
-    },
-    {
-      "id": 23,
-      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
-      "url": "https://arxiv.org/abs/2612.49404",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time u",
-      "published_at": "2027-01-02T21:31:16.851020+05:30"
-    },
-    {
-      "id": 24,
-      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
-      "url": "https://arxiv.org/abs/2612.49421",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must ",
-      "published_at": "2027-01-02T21:31:16.851042+05:30"
-    },
-    {
-      "id": 25,
-      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
-      "url": "https://arxiv.org/abs/2612.49620",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct t",
-      "published_at": "2027-01-02T21:31:16.851050+05:30"
-    },
-    {
-      "id": 26,
-      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
-      "url": "https://arxiv.org/abs/2612.49633",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchi",
-      "published_at": "2027-01-02T21:31:16.851060+05:30"
-    },
-    {
-      "id": 27,
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, wh",
-      "published_at": "2027-01-02T21:31:16.851066+05:30"
+      "published_at": "2027-01-03T02:56:43.300606+05:30"
     },
     {
-      "id": 28,
-      "title": "DeepMind’s New AI Just Changed The AI Race",
-      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable",
-      "published_at": "2027-01-02T21:31:16.851091+05:30"
-    },
-    {
-      "id": 29,
-      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-      "url": "https://latent.space/p/ainews-grok-5/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-      "published_at": "2027-01-02T21:31:16.851102+05:30"
-    },
-    {
-      "id": 30,
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://latent.space/p/dailygram/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
-      "published_at": "2027-01-02T21:31:16.851121+05:30"
-    },
-    {
-      "id": 31,
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://latent.space/p/goodfire-2/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "published_at": "2027-01-02T21:31:16.851128+05:30"
-    },
-    {
-      "id": 32,
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "published_at": "2027-01-02T21:31:16.851134+05:30"
-    },
-    {
-      "id": 33,
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "published_at": "2027-01-02T21:31:16.851148+05:30"
-    },
-    {
-      "id": 34,
+      "id": 22,
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "source": "Google DeepMind News",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851157+05:30"
+      "published_at": "2027-01-03T02:56:43.300615+05:30"
+    },
+    {
+      "id": 23,
+      "title": "DeepMind’s New AI Just Changed The AI Race",
+      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable",
+      "published_at": "2027-01-03T02:56:43.300639+05:30"
+    },
+    {
+      "id": 24,
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabular",
+      "published_at": "2027-01-03T02:56:43.300655+05:30"
+    },
+    {
+      "id": 25,
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We de",
+      "published_at": "2027-01-03T02:56:43.300666+05:30"
+    },
+    {
+      "id": 26,
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to di",
+      "published_at": "2027-01-03T02:56:43.300680+05:30"
+    },
+    {
+      "id": 27,
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time u",
+      "published_at": "2027-01-03T02:56:43.300695+05:30"
+    },
+    {
+      "id": 28,
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must ",
+      "published_at": "2027-01-03T02:56:43.300715+05:30"
+    },
+    {
+      "id": 29,
+      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "url": "https://arxiv.org/abs/2612.49620",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct t",
+      "published_at": "2027-01-03T02:56:43.300723+05:30"
+    },
+    {
+      "id": 30,
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "url": "https://arxiv.org/abs/2612.49633",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchi",
+      "published_at": "2027-01-03T02:56:43.300734+05:30"
+    },
+    {
+      "id": 31,
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "published_at": "2027-01-03T02:56:43.300747+05:30"
+    },
+    {
+      "id": 32,
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "published_at": "2027-01-03T02:56:43.300765+05:30"
+    },
+    {
+      "id": 33,
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "published_at": "2027-01-03T02:56:43.300772+05:30"
+    },
+    {
+      "id": 34,
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "published_at": "2027-01-03T02:56:43.300779+05:30"
     },
     {
       "id": 35,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "published_at": "2027-01-03T02:56:43.300794+05:30"
+    },
+    {
+      "id": 36,
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 188.9k stars · Python — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "published_at": "2027-01-02T21:31:16.851162+05:30"
+      "published_at": "2027-01-03T02:56:43.300799+05:30"
     },
     {
-      "id": 36,
+      "id": 37,
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 164.1k stars · Python — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "published_at": "2027-01-02T21:31:16.851174+05:30"
-    },
-    {
-      "id": 37,
-      "title": "Meet the new tech laws of 2027",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "source": "AI | The Verge",
-      "category": "Other",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
-      "published_at": "2027-01-02T21:31:16.851192+05:30"
+      "published_at": "2027-01-03T02:56:43.300811+05:30"
     },
     {
       "id": 38,
@@ -346,43 +346,43 @@
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Other",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "published_at": "2027-01-02T21:31:16.851206+05:30"
+      "published_at": "2027-01-03T02:56:43.300825+05:30"
     },
     {
       "id": 39,
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "AI | The Verge",
+      "category": "Other",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
+      "published_at": "2027-01-03T02:56:43.300843+05:30"
+    },
+    {
+      "id": 40,
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Research",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
-      "published_at": "2027-01-02T21:31:16.851226+05:30"
+      "published_at": "2027-01-03T02:56:43.300863+05:30"
     },
     {
-      "id": 40,
+      "id": 41,
+      "title": "Diffusion models embedded in SVG file",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2027-01-03T02:56:43.300870+05:30"
+    },
+    {
+      "id": 42,
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851235+05:30"
-    },
-    {
-      "id": 41,
-      "title": "On the reliability of introspective self-reports in language models",
-      "url": "https://arxiv.org/abs/2612.49305",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive acti",
-      "published_at": "2027-01-02T21:31:16.851250+05:30"
-    },
-    {
-      "id": 42,
-      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
-      "url": "https://arxiv.org/abs/2612.49363",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "Research",
-      "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating sch",
-      "published_at": "2027-01-02T21:31:16.851265+05:30"
+      "published_at": "2027-01-03T02:56:43.300879+05:30"
     },
     {
       "id": 43,
@@ -391,7 +391,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Other",
       "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner, responding to Google'",
-      "published_at": "2027-01-02T21:31:16.851286+05:30"
+      "published_at": "2027-01-03T02:56:43.300901+05:30"
     },
     {
       "id": 44,
@@ -400,7 +400,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Image",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you ne",
-      "published_at": "2027-01-02T21:31:16.851297+05:30"
+      "published_at": "2027-01-03T02:56:43.300913+05:30"
     },
     {
       "id": 45,
@@ -409,196 +409,196 @@
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video. Tags: datasette",
-      "published_at": "2027-01-02T21:31:16.851302+05:30"
+      "published_at": "2027-01-03T02:56:43.300918+05:30"
     },
     {
       "id": 46,
-      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-      "source": "Two Minute Papers",
-      "category": "Coding",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com",
-      "published_at": "2027-01-02T21:31:16.851314+05:30"
-    },
-    {
-      "id": 47,
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "source": "Latent Space",
-      "category": "Engineering",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "published_at": "2027-01-02T21:31:16.851327+05:30"
-    },
-    {
-      "id": 48,
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind News",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851336+05:30"
+      "published_at": "2027-01-03T02:56:43.300927+05:30"
     },
     {
-      "id": 49,
+      "id": 47,
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "Google DeepMind News",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851344+05:30"
+      "published_at": "2027-01-03T02:56:43.300935+05:30"
+    },
+    {
+      "id": 48,
+      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+      "source": "Two Minute Papers",
+      "category": "Coding",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com",
+      "published_at": "2027-01-03T02:56:43.300948+05:30"
+    },
+    {
+      "id": 49,
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive acti",
+      "published_at": "2027-01-03T02:56:43.300964+05:30"
     },
     {
       "id": 50,
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Research",
+      "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating sch",
+      "published_at": "2027-01-03T02:56:43.300978+05:30"
+    },
+    {
+      "id": 51,
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space",
+      "category": "Engineering",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "published_at": "2027-01-03T02:56:43.300991+05:30"
+    },
+    {
+      "id": 52,
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 347.3k stars · Shell — An agentic skills framework & software development methodology that works.",
-      "published_at": "2027-01-02T21:31:16.851356+05:30"
+      "summary": "⭐ 347.4k stars · Shell — An agentic skills framework & software development methodology that works.",
+      "published_at": "2027-01-03T02:56:43.301002+05:30"
     },
     {
-      "id": 51,
+      "id": 53,
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 279.0k stars · Python — The agent that grows with you",
-      "published_at": "2027-01-02T21:31:16.851364+05:30"
+      "published_at": "2027-01-03T02:56:43.301010+05:30"
     },
     {
-      "id": 52,
+      "id": 54,
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 229.1k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "published_at": "2027-01-02T21:31:16.851372+05:30"
+      "summary": "⭐ 229.3k stars · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2027-01-03T02:56:43.301018+05:30"
     },
     {
-      "id": 53,
+      "id": 55,
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 160.2k stars · JavaScript — 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-      "published_at": "2027-01-02T21:31:16.851377+05:30"
+      "published_at": "2027-01-03T02:56:43.301023+05:30"
     },
     {
-      "id": 54,
+      "id": 56,
       "title": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
       "source": "GitHub Trending AI",
       "category": "Open Source",
       "summary": "⭐ 151.5k stars · Python — The agent engineering platform.",
-      "published_at": "2027-01-02T21:31:16.851387+05:30"
+      "published_at": "2027-01-03T02:56:43.301033+05:30"
     },
     {
-      "id": 55,
+      "id": 57,
       "title": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "source": "GitHub Trending AI",
       "category": "Open Source",
-      "summary": "⭐ 135.4k stars · Rust — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "published_at": "2027-01-02T21:31:16.851392+05:30"
+      "summary": "⭐ 135.5k stars · Rust — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "published_at": "2027-01-03T02:56:43.301038+05:30"
     },
     {
-      "id": 56,
+      "id": 58,
       "title": "HF Model: TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/models/TelegramMessenger/TinyASR",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 4,494 likes · 391,379 downloads · Task: automatic-speech-recognition",
-      "published_at": "2027-01-02T21:31:16.851402+05:30"
+      "summary": "🔥 Trending on Hugging Face · 4,334 likes · 391,379 downloads · Task: automatic-speech-recognition",
+      "published_at": "2027-01-03T02:56:43.301048+05:30"
     },
     {
-      "id": 57,
+      "id": 59,
       "title": "HF Model: openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/models/openbmb/MiniCPM-o-5_5",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,153 likes · 11,573 downloads · Task: any-to-any",
-      "published_at": "2027-01-02T21:31:16.851411+05:30"
+      "summary": "🔥 Trending on Hugging Face · 1,067 likes · 11,573 downloads · Task: any-to-any",
+      "published_at": "2027-01-03T02:56:43.301057+05:30"
     },
     {
-      "id": 58,
+      "id": 60,
       "title": "HF Model: Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/models/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 12,969 likes · 687,671 downloads · Task: image-text-to-text",
-      "published_at": "2027-01-02T21:31:16.851417+05:30"
+      "summary": "🔥 Trending on Hugging Face · 12,123 likes · 687,671 downloads · Task: image-text-to-text",
+      "published_at": "2027-01-03T02:56:43.301063+05:30"
     },
     {
-      "id": 59,
+      "id": 61,
       "title": "HF Model: sand-ai/MAGI-2",
       "url": "https://huggingface.co/models/sand-ai/MAGI-2",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 788 likes · 3,764 downloads · Task: text-to-video",
-      "published_at": "2027-01-02T21:31:16.851422+05:30"
+      "summary": "🔥 Trending on Hugging Face · 661 likes · 3,764 downloads · Task: text-to-video",
+      "published_at": "2027-01-03T02:56:43.301068+05:30"
     },
     {
-      "id": 60,
+      "id": 62,
       "title": "HF Model: neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/models/neuphonic/neutts-mini-1",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,143 likes · 27,243 downloads · Task: text-to-speech",
-      "published_at": "2027-01-02T21:31:16.851430+05:30"
+      "summary": "🔥 Trending on Hugging Face · 912 likes · 27,243 downloads · Task: text-to-speech",
+      "published_at": "2027-01-03T02:56:43.301076+05:30"
     },
     {
-      "id": 61,
+      "id": 63,
       "title": "HF Model: unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/models/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 5,603 likes · 54,443,922 downloads · Task: image-text-to-text",
-      "published_at": "2027-01-02T21:31:16.851436+05:30"
+      "summary": "🔥 Trending on Hugging Face · 4,860 likes · 54,443,922 downloads · Task: image-text-to-text",
+      "published_at": "2027-01-03T02:56:43.301082+05:30"
     },
     {
-      "id": 62,
-      "title": "HF Model: FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/models/FermionResearch/Neutrino-2",
-      "source": "Hugging Face Blog",
-      "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 1,357 likes · 24,029 downloads · Task: text-generation",
-      "published_at": "2027-01-02T21:31:16.851446+05:30"
-    },
-    {
-      "id": 63,
+      "id": 64,
       "title": "HF Model: riverai-org/River-1-Base",
       "url": "https://huggingface.co/models/riverai-org/River-1-Base",
       "source": "Hugging Face Blog",
       "category": "Open Source",
-      "summary": "🔥 Trending on Hugging Face · 476 likes · 944 downloads · Task: text-generation",
-      "published_at": "2027-01-02T21:31:16.851455+05:30"
+      "summary": "🔥 Trending on Hugging Face · 473 likes · 944 downloads · Task: text-generation",
+      "published_at": "2027-01-03T02:56:43.301091+05:30"
     },
     {
-      "id": 64,
+      "id": 65,
+      "title": "HF Model: Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/models/Lightricks/LTX-2.5",
+      "source": "Hugging Face Blog",
+      "category": "Open Source",
+      "summary": "🔥 Trending on Hugging Face · 17,739 likes · 3,965,429 downloads · Task: image-to-video",
+      "published_at": "2027-01-03T02:56:43.301097+05:30"
+    },
+    {
+      "id": 66,
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Other",
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "published_at": "2027-01-02T21:31:16.851469+05:30"
-    },
-    {
-      "id": 65,
-      "title": "Old Dell Optiplex running 27B model at 15 tps",
-      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2027-01-02T21:31:16.851477+05:30"
-    },
-    {
-      "id": 66,
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "source": "Hacker News",
-      "category": "Products",
-      "summary": "Comments",
-      "published_at": "2027-01-02T21:31:16.851485+05:30"
+      "published_at": "2027-01-03T02:56:43.301111+05:30"
     },
     {
       "id": 67,
@@ -607,169 +607,169 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Coding",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
-      "published_at": "2027-01-02T21:31:16.851492+05:30"
+      "published_at": "2027-01-03T02:56:43.301118+05:30"
     },
     {
       "id": 68,
+      "title": "Kuna is a self-refining decompiler built to be used by agents",
+      "url": "https://noelo.org/blog/kuna-pipeline/",
+      "source": "Hacker News",
+      "category": "Products",
+      "summary": "Comments",
+      "published_at": "2027-01-03T02:56:43.301127+05:30"
+    },
+    {
+      "id": 69,
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face - Blog",
       "category": "Coding",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851496+05:30"
+      "published_at": "2027-01-03T02:56:43.301131+05:30"
     },
     {
-      "id": 69,
+      "id": 70,
       "title": "No more trivial problems",
       "url": "https://simonwillison.net/2027/Jan/2/trivial/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: p",
-      "published_at": "2027-01-02T21:31:16.851501+05:30"
+      "published_at": "2027-01-03T02:56:43.301136+05:30"
     },
     {
-      "id": 70,
+      "id": 71,
       "title": "Jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "source": "Simon Willison's Weblog",
       "category": "Audio",
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-      "published_at": "2027-01-02T21:31:16.851511+05:30"
+      "published_at": "2027-01-03T02:56:43.301146+05:30"
     },
     {
-      "id": 71,
+      "id": 72,
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with ",
-      "published_at": "2027-01-02T21:31:16.851519+05:30"
+      "published_at": "2027-01-03T02:56:43.301173+05:30"
     },
     {
-      "id": 72,
+      "id": 73,
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-      "published_at": "2027-01-02T21:31:16.851525+05:30"
+      "published_at": "2027-01-03T02:56:43.301180+05:30"
     },
     {
-      "id": 73,
+      "id": 74,
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
       "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-      "published_at": "2027-01-02T21:31:16.851532+05:30"
+      "published_at": "2027-01-03T02:56:43.301187+05:30"
     },
     {
-      "id": 74,
+      "id": 75,
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as ANT passes 2 Trillion",
       "url": "https://latent.space/p/ainews-declaude/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
-      "published_at": "2027-01-02T21:31:16.851538+05:30"
+      "published_at": "2027-01-03T02:56:43.301194+05:30"
     },
     {
-      "id": 75,
+      "id": 76,
       "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
       "url": "https://latent.space/p/ai-media-2026/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-      "published_at": "2027-01-02T21:31:16.851544+05:30"
+      "published_at": "2027-01-03T02:56:43.301199+05:30"
     },
     {
-      "id": 76,
+      "id": 77,
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
       "url": "https://latent.space/p/openai-agentic-modes/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "published_at": "2027-01-02T21:31:16.851550+05:30"
+      "published_at": "2027-01-03T02:56:43.301205+05:30"
     },
     {
-      "id": 77,
+      "id": 78,
       "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
       "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "published_at": "2027-01-02T21:31:16.851562+05:30"
+      "published_at": "2027-01-03T02:56:43.301219+05:30"
     },
     {
-      "id": 78,
+      "id": 79,
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "url": "https://latent.space/p/databricks-unity-ontology/",
       "source": "Latent Space",
       "category": "Engineering",
       "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-      "published_at": "2027-01-02T21:31:16.851576+05:30"
-    },
-    {
-      "id": 79,
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "source": "AI | The Verge",
-      "category": "Coding",
-      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
-      "published_at": "2027-01-02T21:31:16.851585+05:30"
+      "published_at": "2027-01-03T02:56:43.301233+05:30"
     },
     {
       "id": 80,
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "AI | The Verge",
-      "category": "Other",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
-      "published_at": "2027-01-02T21:31:16.851607+05:30"
-    },
-    {
-      "id": 81,
-      "title": "PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "AI | The Verge",
-      "category": "Research",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
-      "published_at": "2027-01-02T21:31:16.851624+05:30"
-    },
-    {
-      "id": 82,
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "AI News & Artificial Intelligence | TechCrunch",
       "category": "Other",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "published_at": "2027-01-02T21:31:16.851636+05:30"
+      "published_at": "2027-01-03T02:56:43.301244+05:30"
     },
     {
-      "id": 83,
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "category": "Coding",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "published_at": "2027-01-02T21:31:16.851643+05:30"
-    },
-    {
-      "id": 84,
+      "id": 81,
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "source": "Ars Technica",
       "category": "Other",
       "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-      "published_at": "2027-01-02T21:31:16.851654+05:30"
+      "published_at": "2027-01-03T02:56:43.301255+05:30"
     },
     {
-      "id": 85,
+      "id": 82,
       "title": "Disney rings in the new year with full trailer for Ahsoka S2",
       "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "source": "Ars Technica",
       "category": "Coding",
       "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
-      "published_at": "2027-01-02T21:31:16.851658+05:30"
+      "published_at": "2027-01-03T02:56:43.301260+05:30"
+    },
+    {
+      "id": 83,
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "AI | The Verge",
+      "category": "Coding",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+      "published_at": "2027-01-03T02:56:43.301272+05:30"
+    },
+    {
+      "id": 84,
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "AI | The Verge",
+      "category": "Other",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
+      "published_at": "2027-01-03T02:56:43.301294+05:30"
+    },
+    {
+      "id": 85,
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "AI | The Verge",
+      "category": "Research",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
+      "published_at": "2027-01-03T02:56:43.301312+05:30"
     },
     {
       "id": 86,
@@ -778,7 +778,7 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Other",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-      "published_at": "2027-01-02T21:31:16.851679+05:30"
+      "published_at": "2027-01-03T02:56:43.301334+05:30"
     },
     {
       "id": 87,
@@ -787,7 +787,7 @@
       "source": "Artificial intelligence – MIT Technology Review",
       "category": "Coding",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
-      "published_at": "2027-01-02T21:31:16.851688+05:30"
+      "published_at": "2027-01-03T02:56:43.301342+05:30"
     },
     {
       "id": 88,
@@ -796,7 +796,7 @@
       "source": "Hugging Face - Blog",
       "category": "Research",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851696+05:30"
+      "published_at": "2027-01-03T02:56:43.301351+05:30"
     },
     {
       "id": 89,
@@ -805,7 +805,7 @@
       "source": "Hugging Face - Blog",
       "category": "Chatbot/Assistant",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851705+05:30"
+      "published_at": "2027-01-03T02:56:43.301360+05:30"
     },
     {
       "id": 90,
@@ -814,7 +814,7 @@
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851713+05:30"
+      "published_at": "2027-01-03T02:56:43.301369+05:30"
     },
     {
       "id": 91,
@@ -823,7 +823,7 @@
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851722+05:30"
+      "published_at": "2027-01-03T02:56:43.301378+05:30"
     },
     {
       "id": 92,
@@ -832,7 +832,7 @@
       "source": "Hugging Face - Blog",
       "category": "Audio",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851729+05:30"
+      "published_at": "2027-01-03T02:56:43.301385+05:30"
     },
     {
       "id": 93,
@@ -841,7 +841,7 @@
       "source": "Hugging Face - Blog",
       "category": "Other",
       "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851738+05:30"
+      "published_at": "2027-01-03T02:56:43.301394+05:30"
     },
     {
       "id": 94,
@@ -850,7 +850,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Writing",
       "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. ",
-      "published_at": "2027-01-02T21:31:16.851745+05:30"
+      "published_at": "2027-01-03T02:56:43.301401+05:30"
     },
     {
       "id": 95,
@@ -859,7 +859,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time tra",
-      "published_at": "2027-01-02T21:31:16.851753+05:30"
+      "published_at": "2027-01-03T02:56:43.301409+05:30"
     },
     {
       "id": 96,
@@ -868,7 +868,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Other",
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
-      "published_at": "2027-01-02T21:31:16.851768+05:30"
+      "published_at": "2027-01-03T02:56:43.301426+05:30"
     },
     {
       "id": 97,
@@ -877,7 +877,7 @@
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and",
-      "published_at": "2027-01-02T21:31:16.851776+05:30"
+      "published_at": "2027-01-03T02:56:43.301434+05:30"
     },
     {
       "id": 98,
@@ -886,25 +886,25 @@
       "source": "Simon Willison's Weblog",
       "category": "Coding",
       "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.",
-      "published_at": "2027-01-02T21:31:16.851784+05:30"
+      "published_at": "2027-01-03T02:56:43.301442+05:30"
     },
     {
       "id": 99,
-      "title": "What Anthropic Just Slipped Onto Your Computer",
-      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
-      "source": "Two Minute Papers",
-      "category": "Writing",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github",
-      "published_at": "2027-01-02T21:31:16.851810+05:30"
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind News",
+      "category": "Research",
+      "summary": "No summary available.",
+      "published_at": "2027-01-03T02:56:43.301450+05:30"
     },
     {
       "id": 100,
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
-      "source": "Two Minute Papers",
-      "category": "Other",
-      "summary": "No summary available.",
-      "published_at": "2027-01-02T21:31:16.851820+05:30"
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind News",
+      "category": "Chatbot/Assistant",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "published_at": "2027-01-03T02:56:43.301463+05:30"
     }
   ]
 }
